@@ -30,14 +30,14 @@ contract Badge {
 
     constructor() {
         // Pre-load some fun badges
-        badgeTypes.push(BadgeType(0, "Early Adopter",   "One of the first on Arc Testnet", "🌟", 0));
-        badgeTypes.push(BadgeType(1, "GM Champion",     "Said GM on-chain 10+ times",       "🌅", 0));
-        badgeTypes.push(BadgeType(2, "Arc Explorer",    "Explored the Arc ecosystem",        "🔭", 0));
-        badgeTypes.push(BadgeType(3, "DeFi Curious",    "Tried a DeFi app on Arc",           "💰", 0));
-        badgeTypes.push(BadgeType(4, "Builder",         "Deployed a contract on Arc",        "🔨", 0));
-        badgeTypes.push(BadgeType(5, "Community Hero",  "Supported 5+ pledges on Arc",       "🦸", 0));
-        badgeTypes.push(BadgeType(6, "NFT Minter",      "Minted an NFT on Arc",              "🎨", 0));
-        badgeTypes.push(BadgeType(7, "Voter",           "Voted in an on-chain poll",         "🗳️", 0));
+        badgeTypes.push(BadgeType(0, "Early Adopter",   "One of the first on Arc Testnet", "star",    0));
+        badgeTypes.push(BadgeType(1, "GM Champion",     "Said GM on-chain 10+ times",      "gm",      0));
+        badgeTypes.push(BadgeType(2, "Arc Explorer",    "Explored the Arc ecosystem",       "explore", 0));
+        badgeTypes.push(BadgeType(3, "DeFi Curious",    "Tried a DeFi app on Arc",          "defi",    0));
+        badgeTypes.push(BadgeType(4, "Builder",         "Deployed a contract on Arc",       "build",   0));
+        badgeTypes.push(BadgeType(5, "Community Hero",  "Supported 5+ pledges on Arc",      "hero",    0));
+        badgeTypes.push(BadgeType(6, "NFT Minter",      "Minted an NFT on Arc",             "nft",     0));
+        badgeTypes.push(BadgeType(7, "Voter",           "Voted in an on-chain poll",        "vote",    0));
     }
 
     function claimBadge(uint256 badgeId) external {
